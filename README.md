@@ -1,4 +1,4 @@
-# old-home
+# home-old
 
 Old, unmaintained project. No longer developed.
 
